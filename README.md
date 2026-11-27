@@ -15,6 +15,11 @@ D. Multi-Player Games (And the Distributed-MCU scope)
 - not 3-D video combat simulator
 - no 'level based' progression
 
+///
+
+game-section-type test:
+can you 'play' it while listening/speaking or not?
+
 ////
 
 - map levels modules: nested-regions, town, interior
@@ -382,15 +387,13 @@ One of the most difficult elements to replace may be the person running the game
 - skills vs. stats
 - world-puzzles
 - world-objects
-- 
 
 
 
 Q: Minimalizing a J-RPG/FF 'battle'
 and-or generalizing to other encounters
 
-...
-
+---
 
 ## Another technically tricky issue is 'multi-player'
 
@@ -417,18 +420,15 @@ Case Studies:
 
 
 
-
 The dearth of story in games, and 'LitRPG' Novels
-
 
 
 # World Objects
 
 - scale
 - the 'river of numbers'
-- 
 
-................
+---
 
 
 Grinding to Level Up
@@ -437,9 +437,7 @@ Mini Games
 
 "Side-Quest" & "Monster of the Week": Why derided?
 
-...
-
-...
+---
 
 # Discussions
 
@@ -472,14 +470,11 @@ Other notes on toxicity in chess-culture:
 2. Chess as a tool in war against Europe and Good-Governance https://www.youtube.com/watch?v=0WXUlcca8-Y 
 Apr 27, 2026 4 years and 62-days since the full scale invasion began.
 
-
-...
+---
 
 more fireteam elite commentary
 
-
-...
-
+---
 
 To be clear:
 
@@ -493,16 +488,11 @@ The same with internet-version-1: Even in the software world the pattern is, (As
 
 Again, this is not a trolling criticism of the 
 
-
-...
-
-
-
-...
+---
 
 The minecraft story-gap problem
 
-...
+---
 
 Who Shakespeare Puzzles
 
@@ -515,11 +505,7 @@ choose your own adventure-shakespeare
 
 stateful stories and games: "Shakespeare" and Thomas Hobbes
 
-
-
-
-...
-
+---
 
 Modes:
 
@@ -534,26 +520,20 @@ Interactive modes: (still, a focus on story)
 
 Note: completely random is technically an option but that is not considered here, e.g. a table-top game where virtually everything is randomly decided (which in the extreme replaces not only the GM but also the players)
 
-
-...
+---
 
 mozaic of elements:
 
 "side-quests" are the 'narrative stories'
 
+---
 
-
-
-
-
-
-...
 ROM 2064:
 - sense of place
 - subtle character relationships (non-book-novel closest)
 - 
 
-...
+---
 
 sim-city and sid meyers civilizations:
 
@@ -568,22 +548,19 @@ vs.
 vs.
 4. dynamic-outcomes
 
+---
 
-
-
-...
 Hypothetical outcome-based modular story plot:
-...
 
-
-
+---
 
 art note about realism:
 - 
 - 
 - 
 
-...
+---
+
 dishonpored, oil painting,
 'uncanny vary'
 
@@ -598,9 +575,7 @@ quest for glory 4: voiced
 
 allan commings
 
-
-
-...
+---
 
 Minimal Interface:
 
@@ -612,7 +587,7 @@ there may be three or four options for player interaction with a 'game-object'
 
 This can work as a pop-up choice (or choice-tree), so there is no elaborate key-shortcut system needed to be memorized. 
 
-...
+---
 
 ## Thought Experiment: The world of 'morrow-wind' but taken in a different direction, not photo-realistic combat simulator VR.
 
@@ -624,20 +599,17 @@ What parts of (what parts of) the experience of playing morrow-wind would be pot
 - more options
 - possibly alternative art-styles for the stills and avatars (e.g. as a mod-able area)
 
-- 
-
-
 
 - more 'organization tools' to help manage quests
 
 
-...
+---
 
 Probably a tangent...
 
 Project areas, definition collapse, and tractable areas for both stories and how to scaffold how a choose-you-own-adventure could become a dynamic tree.
 
-... 
+---
 
 Basic tensions:
 
@@ -655,23 +627,17 @@ Bad Graphics Make Better Games, Actually
 Juniper Dev
 https://www.youtube.com/watch?v=-tNvoDw7Pq4 
 
-
-...
+---
 
 Books in Elderscrolls (Games)
 https://www.youtube.com/watch?v=k_pvWTP2lL8 
-...
 
+---
 
 Time Tracking Tabletop
 https://www.youtube.com/watch?v=zyl73XLJWhE&t=430s 
 
-
-
-
-...
-
-
+---
 
 (Possible) Roots of RPG:
 
@@ -704,9 +670,7 @@ Puzzle and antics in detective Noh and humourous Kyogen
 
 From Heikei to Jyoruri to Manga to Anime to Games
 
-
-
-...
+---
 
 And a thought experiment, how could we approach: "morrowind in minecraft"?
 
@@ -725,8 +689,7 @@ How could we reflect a 3-D map in a D2 side-scroll?
 another example here may be pixel-art CloudPunk where there are (I think) two modes: 1. fly over map 2. walk along side-scroll line of map. Where the map is 3D, but the walking interface is a lovely side-scroll.
 
 
-
-...
+---
 
 
 
@@ -811,14 +774,14 @@ And the 'all knowing villain' made no sense and had no story or character develo
 
 Maybe some people liked the 'final boss battle,' and the fun made up for the lack of logic. 
 
-...
+---
 
 - The whole 'astro-pulse' can't be reproduced because of size is utterly nonsensical and unnecessary.
 
 - The 'testing in the lab' is utterly nonsensical and unnecessary.
 
+---
 
-...
 missed opportunities:
 - Flambe's character development to the point of coming to mechman's housewarming party with a housewarming present, is a HUGE character development... and nothing is done with it.
 
@@ -828,12 +791,11 @@ missed opportunities:
 
 - No 'previous generation' development (opportunity, and nothing done with it). 
 
-
-...
+---
 
 The water-boy character is problematic in the same way as the artificial bad-language. It appears that the only reason why his character is in the game is for the player to bully and mock him, even though he is a good person. This is ethically wrong and conspicuously nonsensical in the context of the game. Artificially keeping water-boy as a permanently superficial undeveloped joke character leads to a cynical and sinister overall pattern, though it was more likely sloppy planning.
 
-...
+---
 
 The hyperbolic 'bad language' is so extreme that it is a problem:
 
@@ -865,8 +827,7 @@ E.g. He remembered you carefully advised him? or He remembered that you (contrar
 
 In summary, this ambiguity is marginally unavoidable, but in this case seems extreme.
 
-
-...
+---
 
 Positives for Dispatch:
 
@@ -911,7 +872,7 @@ Also, in various ways, the genuflection to older technology (and to janky techno
 
 
 
-...
+---
 
 Discussion Note:
 
@@ -937,8 +898,7 @@ Would it be possible to have the elements of coherent-story (well managed into a
 
 Or, could there be tools (perhaps like in classic anime that made heavy use of re-used backdrops and re-used visual elements) that could lower the cost of making animations and even help with voice-acting?
 
-
-...
+---
 
 A variation on these questions, which might be too strange to be entirely coherent, is a variation on the question of how you could implement morrowind in Minecraft:
 - How could you implement Dispatch in Minecraft?
@@ -947,7 +907,7 @@ A variation on these questions, which might be too strange to be entirely cohere
 
 The Stranger-Things minecraft (which used pixel-mini-games) might be relevant for this question.
 
-...
+---
 
 Another topic that I want to try to re-emphisize (if with mixed relevance in regards to Dispatch) is the topic of having a game-world where player choices are able to have story-related impacts on the world-map itself (with a classic counter example being the illogical static world of Hogwarts legacy where 'poachers' would perpetually respawn in eternal 'poacher camps' making relatively simple prospect of cleaning the area to restore nature an impossibility, thereby also making the story (the whole game is that you are supposed to do something that the game-system arbitrarily by design prevents)
 
@@ -958,12 +918,7 @@ By having a lower-dimensional, or lower-resolution, map (good) it makes it more 
 
 This might be a segue into adding 'sim-city' and 'civilization' elements into this discussion. While 'simulators' are more dynamic than static world maps, both dynamic-world-simulators and static-world open-sandbox games generally completely lack story and characters, with the tragic default-attractor that 'civilization' type games tend to fall into the same meaningless, storyless, characterless, ever-more-narrow contraction trap of being high-resolution combat-battle simulators. In this overall paper such an outcome is seen as falling into a complete-failure-equilibrium. 
 
-
-
-
-...
-
-
+---
 
 # Lit-RPG and Computer-RPG
 
@@ -987,39 +942,35 @@ Could it be possible that this 'reaction' is a kind of 'second stage' (presuming
 
 For example, this could be a way of viewing the emergence of (at least some lit-RPG books) as a 'hangover' or 'withdrawal symptoms' from a bad decision or bad habit, recognizing that something is amiss. ~"How did we end up in this situation where we fight NPCs and mobs in framework that crosses over meaninglessness into unethical meaning-destruction; and how do I deal with these cravings for meaningful stories and coherent-worlds while A. living in a food-desert of empty-calorie games and B. am still compelled to seek out the empty-calories in a kind of dysfunctional addiction-cycle of bad habits and mis-understood impulses and signals"? 
 
-
-
-...
+---
 
 Discussion of stylized vs. 'photo-realism'
 https://www.youtube.com/watch?v=EhCPSaOVfz0
 
-...
+---
 
 Steam Users Are Punishing AI Games: Now Tim Sweeney Is Mad
 https://www.youtube.com/watch?v=XzSclyZoi4c 
 
+---
 
-
-...
 Fundamental to the existence of the genre of lit-RPG is a global visceral rejection of the lack of story-character-depth in video-games; it has grown and ebbed and flowed for nearly a century and has exploded as an outpouring of longing that extends beyond any particular demographic of people.
 
 Most people are not like me, trying to overtly write about this and analyze it. But the mass popular engagement with lit-RPG represents active-connection by people who are not involved in any historical and intellectual analysis, this is not flocks of followers begrudgingly doing obligatory work assigned by priests of the public, ivory tower, employment, etc., and this kind of organic widespread empirical action is significant.
 
+---
 
-...
 https://www.youtube.com/watch?v=qzm-nZAVz1g
 The background video seems to accurately portray how TES has evolved into a fantasy-battle-simulator, a battle sandbox with lots of battle-simulation options. The video narrative appears to deliberately distance a positive fantasy battle simulator from a story and character based world (portrayed as being negative, (a.k.a. "absolutely fine and great of course... BUT..."), going so far as to shelve "role playing games" as being no longer meaningful. 
 
-
-...
+---
 
 Games:
 https://www.amazon.com/Origins-Political-Order-Prehuman-Revolution-ebook/dp/B00457X7VI 
 
 https://www.amazon.com/Political-Order-Decay-Industrial-Globalization-ebook/dp/B00IQOFS7M 
 
-...
+---
 
 # Type of Choice-Trees
 
@@ -1044,9 +995,7 @@ There may be natural trade-offs that we can set out, which may highlight some th
 
 The more characters there are, the less depth each character can have on average. 
 
-
-
-...
+---
 
 # Story-Crafting: 
 - Peter Jackson's documentary on the making of King Kong
@@ -1057,7 +1006,7 @@ Question full of Puzzles:
 1. Can you make "The Heikei-Monogatari" into a game?
 2. Can you make "The Blue Cliff Record" into a game?
 
-..
+---
 
 # Heikei-Monogatari:
 
@@ -1091,16 +1040,13 @@ Shakespeare (perhaps some 'histories' aside) is limited by the supply of style a
 
 
 
-
-
-
 ### Choices & Interactions
 
 
 - Maze type "choices" & "interactions"
 
 - "Physical" vs. "Linguistic"
-- 
+
 
 
 Games & Game-Theory
@@ -1118,10 +1064,9 @@ More abstractly in terms of language, there is also an interesting language-char
 - close enough... but not ascii
 
 2. Japan's strange Sanskrit-Hybrid Language...
-- 
 
 
-...
+---
 
 RAG-RPG, State, Language-Difficulty
 
@@ -1132,18 +1077,12 @@ There may be a significant and understandable contributor to the contraction-ten
 Montesque and 'Trial By Combat'
 
 
-
 Law, Code Symbols, and the "Sub-Symbolic"
-
-
-
 
 
 "Hello, Traveler!"
 
-
-...
-
+---
 
 Stories, Probability, and Divination:
 - practical language and articulation tricks
@@ -1154,27 +1093,24 @@ Stories, Probability, and Divination:
 
 - Probability, 'Fooled by Randomness' and Odd Quanta
 
-
-...
+---
 
 Direct Skills and Represented Skills
 
-...
+---
 
 Repetitive Language in Real Life
 
-..
+---
 
 https://www.youtube.com/watch?v=370pTa2kJo4 
 Note: a number of these observations relate to story-depth story-navigation questions and tradeoffs.
 
-
-...
+---
 
 Note: approaches to optimized graphics
 
-
-...
+---
 
 2026 08 08
 
@@ -1198,7 +1134,7 @@ There are some games that do not aspire to be anything more than fire-works and 
 
 - castelvania: poster-art
 
-...
+---
 
 Underestimating the difficulty or over-estimating the maturity of a medium:
 
@@ -1238,10 +1174,7 @@ This is not confined to "games." Look at what has happened to the profession of 
 This is a mystery. What is behind these patterns?
 Is the problem the medium itself? Or is the problem a set of other factors. For example, Americans in the 2020's are being so bombarded with blip-vert torrents of flashing-lights and explosions that they are not able to function properly. This may be more of an epidemiology and hygiene problem than a media-limitation problem. 
 
-
-
-
-...
+---
 
 'graduate/promote' model game:
 (youth: school graduation, adult: career promotion)
@@ -1265,8 +1198,7 @@ etc.
 region dynamics:
 - simcity civilization
 
-
-... 
+---
 
 The Economics of Story Publishing:
 
@@ -1277,11 +1209,9 @@ innovation comes from lone authors who do all the product development and then g
 
 - Demand Distortion
 
-
-...
+---
 
 # Case Study: Disco Part 1: Feasible, accessible Game Model
-
 
 
 # Case Study: Disco Part 2: Story, Theater, Audio
@@ -1304,9 +1234,7 @@ While admittedly an abnormal parallel to attempt to draw, there seem to be a num
  - https://www.bbc.co.uk/programmes/articles/23hgH64c0cvLlwYjfmzcztJ/6-ways-disco-changed-the-world 
 - https://www.theguardian.com/music/2011/jun/15/saturday-night-fever 
 
-
-
-...
+---
 
 # Game Design:
 
@@ -1328,3 +1256,170 @@ Another example might be the rise and fall of the John W. Campbell era of Scienc
 
 
 3. What people connect with, even games, tend to ebb and flow with biographies and the zeitgeist of time and place. 
+
+---
+
+Note and example, 
+If colored by history: 1962 "the worst idea I have ever heard"
+stan lee not being able to get publisher permission to make spiderman
+2026: not only a new World record box office opening of all time, but a critical part of a new youth-wave that is saving the entire film industry -> Spiderman
+https://www.economist.com/culture/2026/08/11/gen-z-has-rediscovered-the-joy-of-going-to-the-movies 
+
+---
+
+Flow of time and events in a 'game'
+- scenes of dialogue and character interaction more like a stage-drama
+- not: people standing/walking around like zombies until you interact with them
+
+---
+
+Theater and the Third Place
+
+---
+
+Solo Games vs. Team-Sized Games
+
+
+Challenges of many-multi-player games:
+
+1. Servers, GPUs, and Latency (oddly similar to the GPT-gen AI scaling challenges)
+
+2. 
+
+---
+
+Notable Long-Lasting forms and genres:
+
+1. igo
+2. chess
+3. 52-card-deck
+4. checkers
+5. connect-4
+6. janga
+7. pokemon
+8. side-scroll platformer / top view forward
+9. street-fighter
+10. j-RPG (ff?)
+11. CCG-Deck
+12. mario-cart (first person driver)
+13. Minecraft
+14. point-and-click puzzle visual-novel, avitars
+
+---
+
+Choice Branching vs. Feedback/Reaction Branching
+
+- ways of interpreting the user's input through
+1. primary data and meta-data
+- timing
+
+2. secondary and specific data
+
+---
+
+Art & Stories, personalities, subtleties, depth
+https://www.youtube.com/watch?v=Ig0iXeM1r3c&t=22s
+
+---
+
+study of puzzles
+- https://www.youtube.com/watch?v=_qDne3nQyNU
+
+---
+
+Compute & Gaming: Generative-GPU-Headvy vs. Slim & Lite
+- Efficient Ganmo-Games
+
+---
+
+SQLite - Richard Hipp | SSW 2026
+https://www.youtube.com/watch?v=V_qzqY1bb7I
+
+---
+
+Odin, Rust & "Reach for the Sun"
+
+---
+
+Software quality angle
+
+https://www.youtube.com/watch?v=dDlVIt0HJ0g
+
+...
+
+From 'the history of the future' oculus rift to v1-flop meta-verse
+to 'Muse and v2(?) ar/vr glasses'
++ developer support
+https://www.youtube.com/watch?v=aDpIra7NFuE
+
+...
+
+
+https://zylinski.se/posts/ 
+
+...
+
+Notes on A specific synthesis:
+
+At a high level: combining the text-based-modular aspects of Morrowind with the modular-setting aspects of Minecraft
+
+
+
+- story-rpg:
+-- ziglings, Rustlines, Oddments (Ginger-Snaps), mini-puzzles
+-- based on good writing
+-- rooms, locations, based on minimal pixel art and more written/spoken descriptions of scene
+
+Type of 'locations'
+map-scale: top down travel on map (maybe like jrpg)
+
+top-down 2d ()
+
+side scroll 2d ()
+
+---
+
+Modes & content...
+
+---
+
+Single player / multi-player:
+
+---
+
+Education: Learning, Stories, and Games
+
+1. Can Do (see https://github.com/lineality/definition_behavior_studies )
+
+organic team and project outcomes based game-learning
+
+In theory, given generally-mundane tasks, team-project-challenges present a large enough skill-tree of not-automatically-learned-skills that the risk is more an illusion of impossibility rather than a lack of interesting challenge.
+
+Note: The Comfort-food panic cycle:
+
+"Games" can engage and teach in a way that engages with reality or "games" can be an anesthetic escapism that reinforces illusory learned-helplessness by normalizing a habituated retreat from every-day challenges into short-term fantasies and distractions.
+This is to some degree also cultural, as in comparing the presumption in Japanese culture that art, culture, learning, nature, work, and family, are inherently interconnected in a 'horizontal' web of reality-domains, vs. the US/EU view that presumes ethics, art, culture, and civilization to be a theocratically divorced abstraction that A. resides in hierarchically disparate realms above physical reality and B. that are generally inherently inaccessible for most people and most of reality.
+
+2. Bad Ideas:
+However laudable the attempt at openness was from the 1960s and 70s, the superficial declarations that everything is fine, everything is neutrally equal, there are no bad equilibria, everyone and every system is 'rational', mistakes do not happen, everything should be tried (as a rule), etc., are wrong and counterproductive.
+
+
+---
+
+possible pixel-art lock-pick ideas
+https://www.youtube.com/watch?v=hArEvXqo9G8
+
+---
+
+Bethesda
+https://www.youtube.com/watch?v=_Q1Xa2gjmrs 
+
+---
+
+https://www.youtube.com/watch?v=vlonjIuu3ds 
+Orcs Lore gets INSANE - The Elder Scrolls 6 Lore You Need To Know
+FudgeMuppet
+
+---
+
+
